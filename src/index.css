@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors */
+  --primary: #252522;
+  --secondary: #7a8065;
+  --tertiary: #b8a895;
+
+  /* Base Colors */
+  --surface: #f8f5ef;
+  --surface-container: #ede7dc;
+  --surface-container-low: #f3f0ea;
+  --surface-container-lowest: #ffffff;
+  --surface-container-high: #e6dfd4;
+
+  /* Text Colors */
+  --text-primary: #252522;
+  --text-secondary: #777872;
+  --text-tertiary: #b8a895;
+  --text-white: #ffffff;
+
+  /* Outline / Border */
+  --outline: #777872;
+  --outline-variant: #ded8ce;
+  --border: #ded8ce;
+
+  /* Additional Colors */
+  --muted-olive: #7a8065;
+  --pure-white: #ffffff;
+  --soft-cream: #ede7dc;
+  --warm-ivory: #f8f5ef;
+  --charcoal: #252522;
+
+  /* Error */
+  --error: #ba1a1a;
+  --error-container: #f9dedc;
+
+  /* Button */
+  --button-primary: #252522;
+  --button-primary-hover: #3a3a36;
+  --button-secondary: #7a8065;
+  --button-secondary-hover: #697054;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 30px rgba(37, 37, 34, 0.06);
+  --shadow-card: 0 4px 20px rgba(37, 37, 34, 0.05);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+}
+
+/* Tailwind CSS v4 Theme */
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+
+  --color-surface: var(--surface);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-high: var(--surface-container-high);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-text-white: var(--text-white);
+
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-border: var(--border);
+
+  --color-muted-olive: var(--muted-olive);
+  --color-pure-white: var(--pure-white);
+  --color-soft-cream: var(--soft-cream);
+  --color-warm-ivory: var(--warm-ivory);
+  --color-charcoal: var(--charcoal);
+
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+
+  --color-button-primary: var(--button-primary);
+  --color-button-primary-hover: var(--button-primary-hover);
+  --color-button-secondary: var(--button-secondary);
+  --color-button-secondary-hover: var(--button-secondary-hover);
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-card: var(--shadow-card);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
